@@ -1,7 +1,7 @@
 Daily overview 
 Our Expertise
 Delivering exceptional digital solutions through cutting-edge technology and creative innovation
-
+       hiieee resume update
 Frontend & Backend Development
 Building fast, responsive, and scalable web applications with modern frontend and backend technologies.
 
