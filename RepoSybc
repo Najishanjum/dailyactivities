@@ -39,6 +39,6 @@ Real report download — the Export report button now downloads an actual file (
 Deeper analysis — the analysis now generates prioritized recommendations with impact and effort ratings, optimization suggestions across categories like performance and bundle size, test framework detection, and more issue types including eval usage, innerHTML XSS risks, missing error handling, hardcoded URLs, and missing .gitignore/LICENSE files. The Blueprint tab now shows an optimization suggestions section and test framework info.
 
 
-
+tdy feel demotivtaed into this stage
 
 
