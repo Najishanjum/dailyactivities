@@ -14,3 +14,4 @@ Financial Dashboard: http://localhost:3000/app
 Guided 2-Minute Demo: http://localhost:3000/demo
 Onboarding Wizard: http://localhost:3000/app/onboarding
 Sample Client Payment Page: http://localhost:3000/pay/7xKXtg2CW87d97TXJSDpbD5jBkheTqA83TZRuJosgAsU
+holdmint may have some bug we have to fix this and redeploy it
